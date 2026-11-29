@@ -1,0 +1,7 @@
+services:
+  toolkit:
+    build: .
+    container_name: pdf-toolkit
+    ports:
+      - "8080:80"
+    restart: unless-stopped
